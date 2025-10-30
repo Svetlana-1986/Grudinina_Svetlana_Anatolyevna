@@ -27,7 +27,7 @@ console.log(myFavoriteFilm);
 
 // npm install prompt-sync
 
-const prompt = require("prompt-sync")();
+// const prompt = require("prompt-sync")();
 
 const min = Number(prompt("Введите минимальное число: "));
 const max = Number(prompt("Введите максимальное число: "));
